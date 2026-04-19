@@ -1,0 +1,109 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.h(17,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.h(21,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.h(35,78): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.h(36,78): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.h(13,70): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.h(17,42): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.h(30,78): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.h(31,78): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.h(41,63): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.h(13,71): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.h(17,40): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.h(20,42): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.h(33,81): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.h(34,81): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.h(44,64): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(17,45): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(23,47): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(80,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(80,48): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(94,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(94,49): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(109,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(109,33): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(126,67): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\DigitString.cpp(142,67): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.cpp(5,69): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.cpp(14,51): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.cpp(96,67): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.cpp(109,67): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPub.cpp(141,52): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.cpp(5,71): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.cpp(14,52): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.cpp(104,70): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.cpp(117,70): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1H\lab5.1H\FractionPriv.cpp(151,53): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Coding\OOP\lab5.1H\x64\Debug\UnitTest1.lib and object D:\Coding\OOP\lab5.1H\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Coding\OOP\lab5.1H\x64\Debug\UnitTest1.dll
